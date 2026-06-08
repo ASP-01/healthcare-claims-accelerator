@@ -1,0 +1,1 @@
+# healthcare-claims-accelerator package
